@@ -1,2 +1,3 @@
-# zweitblick-bau-website
-Website zweitblick-bau.de
+# zweitblick-bau.de
+
+Statische Website von Zweitblick Bau – Pascal Hauber (GitHub Pages).
