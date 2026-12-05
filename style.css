@@ -43,3 +43,21 @@ footer a{color:#fff;margin-right:16px}
 .legal h2{font-size:1.25rem;margin-top:32px}
 .legal{padding:40px 0 60px}
 @media(max-width:600px){h1{font-size:1.8rem}nav a{margin:0 14px 0 0}.hero{padding:44px 0 36px}}
+.card h3 a{color:var(--ink);text-decoration:none}
+.card h3 a:hover{color:var(--acc)}
+.card .kick{margin:0 0 4px}
+.post{padding:40px 0 56px}
+.post .wrap{max-width:760px}
+.post h1{font-size:2rem}
+.post h2{font-size:1.35rem;margin-top:34px}
+.post .meta{color:var(--muted);font-size:.9rem;margin:0 0 24px}
+.post table{border-collapse:collapse;width:100%;margin:12px 0 18px;font-size:.95rem}
+.post th,.post td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+.post th{background:var(--soft)}
+.post .box{margin:22px 0}
+.postlist{list-style:none;padding:0;margin:0}
+.postlist li{border-bottom:1px solid var(--line);padding:20px 0}
+.postlist h2{font-size:1.25rem;margin:4px 0 6px}
+.postlist h2 a{color:var(--ink);text-decoration:none}
+.postlist h2 a:hover{color:var(--acc)}
+.postlist p{margin:0}
