@@ -3,6 +3,7 @@
   var $ = function(id){ return document.getElementById(id); };
   var eur = function(n){ return (Math.round(n/100)*100).toLocaleString('de-DE') + ' €'; };
   var form = $('rf'), lo = 0, hi = 0;
+  var GELB = 0.85, ROT = 1.10; // Ampel: unter 85 % der Untergrenze gelb, über 110 % der Obergrenze rot
   function vals(){
     var v = {};
     form.querySelectorAll('input,select').forEach(function(el){
@@ -30,10 +31,10 @@
     var box = $('verdict'), p = +String($('preis').value).replace(/[^\d]/g,'');
     if (!p) { box.className = 'verdict'; return; }
     var cls, t, x;
-    if (p < lo * 0.85) {
+    if (p < lo * GELB) {
       cls = 'y'; t = 'Auffällig günstig';
       x = 'Ihr Angebot liegt unter der üblichen Spanne. Das kann ein guter Preis sein. Oft fehlen aber Positionen wie Gerüst, Entsorgung oder Anschlüsse, die später als Nachtrag kommen.';
-    } else if (p > hi * 1.1) {
+    } else if (p > hi * ROT) {
       cls = 'r'; t = 'Über dem üblichen Rahmen';
       x = 'Ihr Angebot liegt über der Spanne. Häufigster Grund sind zu groß angesetzte Mengen. Echter Fall: Ein Dach wurde mit 120 m² angeboten und mit über 146 m² abgerechnet.';
     } else {
@@ -43,7 +44,6 @@
     box.className = 'verdict show ' + cls;
     box.innerHTML = '<b>' + t + '</b>' + x +
       '<br><a class="btn" href="../#check">Angebot prüfen lassen, ab 179 €</a><a class="btn ghost" href="' + ZB.checkliste + '">Selbst prüfen: Checkliste 19 €</a>';
-    try { if (window.gtag) gtag('event', 'ampel', {ergebnis: cls, gewerk: ZB.gewerk}); } catch(e) {}
   }
   form.addEventListener('input', run);
   form.addEventListener('change', run);
