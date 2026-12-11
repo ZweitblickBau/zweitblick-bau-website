@@ -1,0 +1,34 @@
+.rechner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:26px}
+.rechner fieldset{border:1px solid var(--line);border-radius:8px;padding:20px;margin:0;background:#fff}
+.rechner legend{font-weight:700;padding:0 6px}
+.rechner label{display:block;font-weight:600;font-size:.92rem;margin:14px 0 6px}
+.rechner label:first-of-type{margin-top:4px}
+.rechner input,.rechner select{width:100%;font:16px system-ui,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:6px;min-height:44px;background:#fff;color:var(--ink)}
+.rechner input[type=range]{padding:0;border:0;accent-color:var(--acc)}
+.rechner :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.out{background:var(--ink);color:#fff;border-radius:8px;padding:22px}
+.out .sum{font-size:2rem;font-weight:700;line-height:1.15;margin:4px 0}
+.out .sub{color:#cfd6dc;font-size:.9rem}
+.bars{display:grid;gap:7px;margin:16px 0 4px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 6.2em;gap:10px;align-items:center;font-size:.88rem}
+.bar i{display:block;height:9px;border-radius:3px;background:#5b6b78}
+.bar:first-child i{background:var(--acc)}
+.bar b{text-align:right;white-space:nowrap;font-weight:600}
+.ampel{margin-top:18px;border-top:1px solid #3a4853;padding-top:16px}
+.ampel label{color:#fff;margin-top:0}
+.ampel input{background:#fff}
+.verdict{display:none;margin-top:12px;border-radius:6px;padding:14px 16px;color:var(--ink);background:#fff}
+.verdict.show{display:block}
+.verdict b{display:block;font-size:1.05rem;margin-bottom:4px}
+.verdict.g{border-left:6px solid #2e7d32}.verdict.y{border-left:6px solid #e0a100}.verdict.r{border-left:6px solid #c62828}
+.verdict .btn{margin-top:10px}
+.orte{columns:3 12em;padding:0;list-style:none;margin:10px 0 0}
+.orte li{margin:3px 0}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:.6em 0 0;color:var(--muted)}
+.pt{border-collapse:collapse;width:100%;font-size:.95rem;margin-top:10px}
+.pt th,.pt td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+.pt td:last-child,.pt th:last-child{text-align:right;white-space:nowrap}
+@media(max-width:760px){.rechner{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.bar{grid-template-columns:7.2em minmax(0,1fr) 5.6em}}
