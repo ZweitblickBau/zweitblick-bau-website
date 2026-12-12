@@ -27,8 +27,5 @@
 details{border-bottom:1px solid var(--line);padding:14px 0}
 summary{font-weight:600;cursor:pointer}
 details p{margin:.6em 0 0;color:var(--muted)}
-.pt{border-collapse:collapse;width:100%;font-size:.95rem;margin-top:10px}
-.pt th,.pt td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
-.pt td:last-child,.pt th:last-child{text-align:right;white-space:nowrap}
 @media(max-width:760px){.rechner{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.bar{grid-template-columns:7.2em minmax(0,1fr) 5.6em}}
