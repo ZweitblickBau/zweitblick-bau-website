@@ -76,11 +76,10 @@
 <p>© 2026 Zweitblick Bau – Pascal Hauber, Rudersberg</p>
 <a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a>
 </div></footer>
-<script>/* Längen/Gerüst aus der Grundfläche geschätzt: quadratischer Grundriss, Traufhöhe 6 m, 2 Fallrohre à 6 m je Traufseite. */
+<script>
 window.ZB={gewerk:"Dach",checkliste:"https://www.digistore24.com/product/783440",flaeche:"Dachfläche",area:v=>Math.round(v.gf*v.df[0]*1.1),calc:v=>{const B=1.19,a=Math.round(v.gf*v.df[0]*1.1),s=Math.sqrt(v.gf),g=4*s*6,t=v.df[1]*s,fr=v.df[1]*2*6,P=[
 ['Eindeckung',a*v.mat[0],a*v.mat[1]],['Dämmung',a*v.dae[0],a*v.dae[1]],['Abriss + Entsorgung',a*22,a*30],
 ['Gerüst',g*15+t*15,g*22+t*22],['Dachfenster',v.fen*1800,v.fen*2600],['Rinnen + Fallrohre',t*34+fr*60,t*42+fr*90]];
-/* Dach komplett 450–650 €/m² als grober Gesamtrahmen, Dachfenster kommen dazu. Rest = nicht einzeln bepreiste Leistungen. */
 const sl=P.reduce((x,p)=>x+p[1],0),sh=P.reduce((x,p)=>x+p[2],0),zl=Math.max(sl,a*450+v.fen*1800),zh=Math.max(sh,a*650+v.fen*2600);
 P.push(['Weitere Leistungen (Unterkonstruktion, Anschlüsse, Details u. a.)',Math.max(0,zl-sl),Math.max(0,zh-sh)]);return P.map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
 <script src="rechner.js"></script>
