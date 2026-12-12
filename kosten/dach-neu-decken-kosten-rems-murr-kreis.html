@@ -76,9 +76,12 @@
 <a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a>
 </div></footer>
 <script>/* Längen/Gerüst aus der Grundfläche geschätzt: quadratischer Grundriss, Traufhöhe 6 m, 2 Fallrohre à 6 m je Traufseite. */
-window.ZB={gewerk:"Dach",checkliste:"https://www.digistore24.com/product/783440",flaeche:"Dachfläche",area:v=>Math.round(v.gf*v.df[0]*1.1),calc:v=>{const B=1.19,a=Math.round(v.gf*v.df[0]*1.1),s=Math.sqrt(v.gf),g=4*s*6,t=v.df[1]*s,fr=v.df[1]*2*6;return[
+window.ZB={gewerk:"Dach",checkliste:"https://www.digistore24.com/product/783440",flaeche:"Dachfläche",area:v=>Math.round(v.gf*v.df[0]*1.1),calc:v=>{const B=1.19,a=Math.round(v.gf*v.df[0]*1.1),s=Math.sqrt(v.gf),g=4*s*6,t=v.df[1]*s,fr=v.df[1]*2*6,P=[
 ['Eindeckung',a*v.mat[0],a*v.mat[1]],['Dämmung',a*v.dae[0],a*v.dae[1]],['Abriss + Entsorgung',a*22,a*30],
-['Gerüst',g*15+t*15,g*22+t*22],['Dachfenster',v.fen*1800,v.fen*2600],['Rinnen + Fallrohre',t*34+fr*60,t*42+fr*90]].map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
+['Gerüst',g*15+t*15,g*22+t*22],['Dachfenster',v.fen*1800,v.fen*2600],['Rinnen + Fallrohre',t*34+fr*60,t*42+fr*90]];
+/* Gesamtaufbau komplett 450–650 €/m² (Tonziegel + Aufsparrendämmung), Eindeckung/Dämmung verschieben die Spanne, Dachfenster kommen dazu. Rest = nicht einzeln bepreiste Leistungen. */
+const zl=a*(450+v.mat[0]-50+v.dae[0]-90)+v.fen*1800,zh=a*(650+v.mat[1]-80+v.dae[1]-130)+v.fen*2600,sl=P.reduce((x,p)=>x+p[1],0),sh=P.reduce((x,p)=>x+p[2],0);
+P.push(['Weitere Leistungen (Lattung, Unterdeckung, Anschlüsse u. a.)',Math.max(0,zl-sl),Math.max(0,zh-sh)]);return P.map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
 <script src="rechner.js"></script>
 </body>
 </html>
