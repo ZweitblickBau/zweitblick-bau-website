@@ -45,7 +45,7 @@
 </div>
 </div>
 </form>
-<p class="note" style="margin-top:14px">Richtwerte 2026 inkl. MwSt., aus öffentlichen Kostenübersichten und meiner Erfahrung als Projektleiter. Kein Angebot: Zustand, Zugang und Details verändern den Preis.</p>
+<p class="note" style="margin-top:14px">Richtwerte 2026 inkl. MwSt. aus meiner Erfahrung als Projektleiter, gerundet. Kein Angebot: Zustand, Zugang und Details verändern den Preis.</p>
 </div></div>
 
 <section><div class="wrap">
@@ -73,9 +73,8 @@
 <p>© 2026 Zweitblick Bau – Pascal Hauber, Rudersberg</p>
 <a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a>
 </div></footer>
-<script>window.ZB={gewerk:"Trockenbau",checkliste:"https://www.digistore24.com/product/783887",flaeche:"Fläche",area:v=>v.wand+v.decke+v.dach,calc:v=>{const a=v.wand+v.decke+v.dach;return[
-['Wände',v.wand*45,v.wand*70],['Decken',v.decke*50,v.decke*90],['Dachschrägen',v.dach*80,v.dach*140],
-['Baustelle + Entsorgung',a?300:0,a?900:0]]}};</script>
+<script>window.ZB={gewerk:"Trockenbau",checkliste:"https://www.digistore24.com/product/783887",flaeche:"Fläche",area:v=>v.wand+v.decke+v.dach,calc:v=>{const B=1.19;return[
+['Wände',v.wand*40,v.wand*60],['Decken',v.decke*60,v.decke*90],['Dachschrägen',v.dach*60,v.dach*80]].map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
 <script src="rechner.js"></script>
 </body>
 </html>
