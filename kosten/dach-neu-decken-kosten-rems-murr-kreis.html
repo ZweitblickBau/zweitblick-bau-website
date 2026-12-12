@@ -47,7 +47,7 @@
 </div>
 </div>
 </form>
-<p class="note" style="margin-top:14px">Richtwerte 2026 inkl. MwSt. aus meiner Erfahrung als Projektleiter, gerundet. Gerüst- und Rinnenlängen sind aus der Grundfläche geschätzt. Kein Angebot: Zustand, Zugang und Details verändern den Preis.</p>
+<p class="note" style="margin-top:14px">Richtwerte 2026 inkl. MwSt. aus meiner Erfahrung als Projektleiter, gerundet. Gerüst- und Rinnenlängen sind aus der Grundfläche geschätzt. Die Spanne ist bewusst breit: Material, Zustand und Details entscheiden, ob Ihr Projekt eher unten oder oben liegt. Wo genau, klärt der Angebots-Check. Kein Angebot: Zustand, Zugang und Details verändern den Preis.</p>
 </div></div>
 
 <section><div class="wrap">
@@ -59,6 +59,7 @@
 
 <section><div class="wrap">
 <h2>Dachsanierung im Rems-Murr-Kreis: worauf es ankommt</h2>
+<div class="box" style="margin-bottom:22px"><strong>Günstig ist nicht gleich gut, teuer nicht automatisch besser.</strong> Ein günstiges Produkt kann ordentlich sein, und manches Teure bringt kaum Mehrnutzen. Bei einigen Grundsachen sollten Sie aber nicht sparen, weil es Ihnen später zum Verhängnis wird: Dämmung, Blech- und Klempnerarbeiten, Farbe, Putz innen wie außen. Was hier zu früh nachlässt, müssen Sie Jahre früher erneuern, oft mit neuem Gerüst. Das kostet Geld, Zinsen und Nerven und drückt den Wert Ihrer Immobilie. Rechnen Sie deshalb über die Lebensdauer, nicht nur mit dem heutigen Preis.</div>
 <p>Im Großraum Stuttgart liegen Handwerkerpreise erfahrungsgemäß eher im oberen Bereich, und gute Dachdecker sind oft Monate im Voraus ausgebucht. Holen Sie deshalb früh zwei bis drei Angebote ein und vergleichen Sie sie Position für Position, nicht nur die Endsumme.</p><p>In vielen Baugebieten macht der Bebauungsplan Vorgaben zu Farbe und Form der Eindeckung. Fragen Sie im Zweifel bei Ihrer Gemeinde nach, bevor Sie sich festlegen. Wird das Dach erneuert, schreibt das Gebäudeenergiegesetz in vielen Fällen eine Dämmung vor. Für die Dämmung gibt es meist Förderung, der Antrag muss vor der Beauftragung gestellt werden.</p>
 <p>Ich prüfe Angebote für Bauherren aus dem ganzen Kreis, zum Beispiel aus:</p>
 <ul class="orte"><li>Waiblingen</li><li>Fellbach</li><li>Schorndorf</li><li>Backnang</li><li>Winnenden</li><li>Weinstadt</li><li>Remshalden</li><li>Kernen im Remstal</li><li>Leutenbach</li><li>Schwaikheim</li><li>Korb</li><li>Murrhardt</li><li>Welzheim</li><li>Rudersberg</li><li>Plüderhausen</li><li>Urbach</li><li>Weissach im Tal</li><li>Aspach</li><li>Oppenweiler</li><li>Sulzbach an der Murr</li><li>Kaisersbach</li><li>Alfdorf</li><li>Berglen</li><li>Allmersbach im Tal</li></ul>
@@ -79,9 +80,9 @@
 window.ZB={gewerk:"Dach",checkliste:"https://www.digistore24.com/product/783440",flaeche:"Dachfläche",area:v=>Math.round(v.gf*v.df[0]*1.1),calc:v=>{const B=1.19,a=Math.round(v.gf*v.df[0]*1.1),s=Math.sqrt(v.gf),g=4*s*6,t=v.df[1]*s,fr=v.df[1]*2*6,P=[
 ['Eindeckung',a*v.mat[0],a*v.mat[1]],['Dämmung',a*v.dae[0],a*v.dae[1]],['Abriss + Entsorgung',a*22,a*30],
 ['Gerüst',g*15+t*15,g*22+t*22],['Dachfenster',v.fen*1800,v.fen*2600],['Rinnen + Fallrohre',t*34+fr*60,t*42+fr*90]];
-/* Gesamtaufbau komplett 450–650 €/m² (Tonziegel + Aufsparrendämmung), Eindeckung/Dämmung verschieben die Spanne, Dachfenster kommen dazu. Rest = nicht einzeln bepreiste Leistungen. */
-const zl=a*(450+v.mat[0]-50+v.dae[0]-90)+v.fen*1800,zh=a*(650+v.mat[1]-80+v.dae[1]-130)+v.fen*2600,sl=P.reduce((x,p)=>x+p[1],0),sh=P.reduce((x,p)=>x+p[2],0);
-P.push(['Weitere Leistungen (Lattung, Unterdeckung, Anschlüsse u. a.)',Math.max(0,zl-sl),Math.max(0,zh-sh)]);return P.map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
+/* Dach komplett 450–650 €/m² als grober Gesamtrahmen, Dachfenster kommen dazu. Rest = nicht einzeln bepreiste Leistungen. */
+const sl=P.reduce((x,p)=>x+p[1],0),sh=P.reduce((x,p)=>x+p[2],0),zl=Math.max(sl,a*450+v.fen*1800),zh=Math.max(sh,a*650+v.fen*2600);
+P.push(['Weitere Leistungen (Unterkonstruktion, Anschlüsse, Details u. a.)',Math.max(0,zl-sl),Math.max(0,zh-sh)]);return P.map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
 <script src="rechner.js"></script>
 </body>
 </html>
