@@ -76,11 +76,10 @@
 <p>© 2026 Zweitblick Bau – Pascal Hauber, Rudersberg</p>
 <a href="../impressum.html">Impressum</a><a href="../datenschutz.html">Datenschutz</a>
 </div></footer>
-<script>/* Gerüstfläche ≈ Wandfläche. */
+<script>
 window.ZB={gewerk:"Fassade",checkliste:"https://www.digistore24.com/product/783884",flaeche:"Wandfläche",area:v=>v.wf,calc:v=>{const B=1.19,w=v.art[0]>=100,P=[
 ['Putz / Dämmung',v.wf*v.art[0],v.wf*v.art[1]],['Gerüst',v.wf*15,v.wf*22],['Reinigen + grundieren',v.wf*8,v.wf*12],
 ['Sockel-Zulage',w?v.so*20:0,w?v.so*40:0]];
-/* WDVS komplett 250–400 €/m² Fassadenfläche; Rest = Laibungen, Fensterbänke, Anschlüsse usw. */
 if(w){const sl=P.reduce((x,p)=>x+p[1],0),sh=P.reduce((x,p)=>x+p[2],0);P.push(['Weitere Leistungen (Laibungen, Fensterbänke, Anschlüsse u. a.)',Math.max(0,v.wf*250-sl),Math.max(0,v.wf*400-sh)]);}
 return P.map(p=>[p[0],p[1]*B,p[2]*B])}};</script>
 <script src="rechner.js"></script>
