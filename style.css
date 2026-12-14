@@ -61,3 +61,10 @@ footer a{color:#fff;margin-right:16px}
 .postlist h2 a{color:var(--ink);text-decoration:none}
 .postlist h2 a:hover{color:var(--acc)}
 .postlist p{margin:0}
+
+.about{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:36px;align-items:center}
+.about-img{width:100%;height:auto;border-radius:12px}
+@media(max-width:720px){.about{grid-template-columns:1fr}.about-img{max-width:340px}}
+.author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);margin-top:28px;padding-top:18px}
+.author img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--soft)}
+.author p{margin:0;font-size:.92rem;color:var(--muted)}
